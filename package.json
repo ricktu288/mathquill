@@ -8,6 +8,7 @@
     "url": "https://github.com/mathquill/mathquill.git"
   },
   "files": [
+    "index.js",
     "build/mathquill.{css,js,min.js}",
     "build/fonts/Symbola.*",
     "quickstart.html"
@@ -26,6 +27,10 @@
     "*.{ts,js,css,html}": "prettier --write"
   },
   "scripts": {
-    "prepare": "husky install"
+    "prepare": "husky install && make dev NO_INSTALL=1"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "jquery": "^3.7.1"
   }
 }
